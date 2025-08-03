@@ -1,4 +1,4 @@
-# RegEffectsPMD: Regularization Effects in Policy Mirror Descent
+# On the Effect of Regularization in Policy Mirror Descent
 
 This repository contains the implementation for studying regularization effects in Policy Mirror Descent (PMD) algorithms for reinforcement learning. For detailed theoretical background and experimental results, please refer to our paper:
 

@@ -8,7 +8,7 @@ import dataclasses
 from regeffectspmd.envs.env_suite import env_map
 from regeffectspmd.envs.init_envs import init_env_suite
 
-from regeffectspmd.Algorithm.Alg import create_train_object, create_eval_object
+from regeffectspmd.algorithm.pmd import create_train_object, create_eval_object
 
 from regeffectspmd.util.train_util.helper_heatmap import get_temperature_parameters, generate_iterables
 from regeffectspmd.util.logging.log_util import setup_logging, get_logging_path, log_local, log_eval
