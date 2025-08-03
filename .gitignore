@@ -1,0 +1,13 @@
+.conda_config
+todo.md
+run/
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+.vscode
+
+/logging/
+environment.yaml
+
+

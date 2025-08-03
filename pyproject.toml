@@ -1,0 +1,14 @@
+[project]
+name = "regeffectspmd"
+version = "0.1.0"
+description = "My project for regularization in first-order methods for model-free RL"
+authors = [
+    { name = "Felix K.", email = "kleukerjf@liacs.leidenuniv.nl" }
+]
+
+[project.scripts]
+test = "test:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
